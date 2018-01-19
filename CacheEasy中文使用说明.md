@@ -11,3 +11,6 @@
 ## [部署实例](https://github.com/joyieldInc/cacheeasy/wiki/%E9%83%A8%E7%BD%B2%E5%AE%9E%E4%BE%8B)
 ## [加入集群](https://github.com/joyieldInc/cacheeasy/wiki/%E5%8A%A0%E5%85%A5%E9%9B%86%E7%BE%A4)
 ## [集群管理](https://github.com/joyieldInc/cacheeasy/wiki/%E9%9B%86%E7%BE%A4%E7%AE%A1%E7%90%86)
+## [集群配置](https://github.com/joyieldInc/cacheeasy/wiki/%E9%9B%86%E7%BE%A4%E9%85%8D%E7%BD%AE)
+## [集群拓扑](https://github.com/joyieldInc/cacheeasy/wiki/%E9%9B%86%E7%BE%A4%E6%8B%93%E6%89%91)
+## [分区调整](https://github.com/joyieldInc/cacheeasy/wiki/%E5%88%86%E5%8C%BA%E8%B0%83%E6%95%B4)
