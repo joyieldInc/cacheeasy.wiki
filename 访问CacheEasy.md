@@ -1,4 +1,5 @@
-在CacheEasy成功启动后，就可以通过浏览器来访问CacheEasy服务了，具体如何启动服务请参阅[安装CacheEasy](https://github.com/joyieldInc/cacheeasy/wiki/%E5%AE%89%E8%A3%85CacheEasy)
+在CacheEasy成功启动后，就可以通过浏览器来访问CacheEasy服务了，具体如何启动服务请参阅
+[安装CacheEasy](https://github.com/joyieldInc/cacheeasy/wiki/%E5%AE%89%E8%A3%85CacheEasy)
 
 # 登陆/修改密码
 首次访问CacheEasy会自动跳转到登陆页面，如下图所示：
