@@ -133,3 +133,5 @@ CacheEasy服务启动以后，一旦服务因为某种原因退出，或者机�
 CacheEasy服务成功启动以后就可以通过浏览器来访问和管理了，默认情况下，浏览器打开以下地址即可：
 
     http://server_name:7800
+
+详细介绍请参见[访问CacheEasy](https://github.com/joyieldInc/cacheeasy/wiki/%E8%AE%BF%E9%97%AECacheEasy)
