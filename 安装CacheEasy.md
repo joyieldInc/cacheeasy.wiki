@@ -7,7 +7,7 @@
 推荐以下Linux发行版：
 
 + CentOS 6.0（或对应的RedHat）及以上
-+ Ubuntu 12.02及以上
++ Ubuntu 12.04及以上
 
 其它的Linux发行版没有经过测试，理论上也是可行的
 
